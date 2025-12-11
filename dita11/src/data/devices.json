@@ -1,0 +1,58 @@
+[
+    {
+        "id":1,
+        "name":"Razer BlackWidow V4 Pro",
+        "type":"Keyboard",
+        "price":199.99,
+        "image":"https://imgs.search.brave.com/sTprHakOw1xUEGRqnyzrF72n5nQdOOErBCmdjFJUd6o/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMyLnJhemVyem9u/ZS5jb20vaW1hZ2Vz/L3BueC5hc3NldHMv/MDU4Zjg0ZjdjOTRj/Nzg3ODBmMjI3OTk4/YmJjMDM2ODMvcmF6/ZXItYmxhY2t3aWRv/dy12My1oYWxvLWVk/aXRpb24taGVyby1t/b2JpbGUuanBn"
+    },
+     {
+        "id":2,
+        "name":"Logitech G915 TKL",
+        "type":"Mouse",
+        "price":49,
+        "image":"https://imgs.search.brave.com/IQ0FZsJzEUFOQRk3RCERbK8248TZ7QdnbwXAivilmeo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90YXJn/ZXQuc2NlbmU3LmNv/bS9pcy9pbWFnZS9U/YXJnZXQvR1VFU1Rf/MjQzMjJjMDItZDQ3/My00NWExLWI2NTMt/Yjc2M2ZjOGMxYTdj/P3dpZD04MDAmaGVp/PTgwMCZxbHQ9ODAm/Zm10PXBqcGVn"
+    },
+     {
+        "id":3,
+        "name":"HyperX Cloud III",
+        "type":"Headset",
+        "price":99,
+        "image":"https://imgs.search.brave.com/cR9jr_UlWUJKd2xU4BN8G0QuO3LAVM-R9tJV3dngtFo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/c2hvcGlmeS5jb20v/cy9maWxlcy8xLzA1/NjEvODM0NS81OTAx/L2ZpbGVzL2tmLTMt/aHlwZXJ4LWNsb3Vk/LWlpLmpwZw"
+    },
+    {
+        "id":4,
+        "name":"Nintendo Switch OLED",
+        "type":"Console",
+        "price":349.99,
+        "image":"https://imgs.search.brave.com/aRVKLmP2eGXonmrc7l6FyEXJP0hhsiXrI-3FgRWFQvw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMubmludGVuZG9s/aWZlLmNvbS9jOTM2/ODllNTA0ZGM1L25p/bnRlbmRvLXN3aXRj/aC1vbGVkLW1vZGVs/LjkwMHguanBn"
+    },
+    {
+        "id":5,
+        "name":"Xbox Series X",
+        "type":"Console",
+        "price":499.99,
+        "image":"https://imgs.search.brave.com/1QA0lkdxH5Uuz5ZLxu8BopstmZfw9vKNaLaFwvlfuus/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jMS5u/ZXdlZ2dpbWFnZXMu/Y29tL3Byb2R1Y3Rp/bWFnZS9uYjY0MC82/OC0xMDUtMjczLVYw/MS5qcGc"
+    },
+    {
+        "id":6,
+        "name":"ASUS ROG Strix RTX 4070",
+        "type":"GPU",
+        "price":699.99,
+        "image":"https://imgs.search.brave.com/q22ABZPy1cJy0csg9RZurvYjNvJqJTuwlE-2-A8X3CQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jMS5u/ZXdlZ2dpbWFnZXMu/Y29tL3Byb2R1Y3Rp/bWFnZS9uYjY0MC8x/NC0xMjYtNjA0LTA0/LnBuZw"
+    },
+    {
+        "id":7,
+        "name":"SteelSeries Rival 5",
+        "type":"Mouse",
+        "price":59.99,
+        "image":"https://imgs.search.brave.com/NeCSA-R_Mc56TSczuvDtj0i5VN69mS4INTamxBVFl00/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS50b3BhY2hhdC5j/b20vbWVkaWEvczEy/MDAvNjE5ZmE4MTBj/ZTVkZTQyODczNjQx/ZTkzLmpwZw"
+    },
+    {
+        "id":8,
+        "name":"Elgato Stream Deck MK.2",
+        "type":"Accessory",
+        "price":149.99,
+        "image":"https://imgs.search.brave.com/5XNdYuSdf9tm3lSdXDQEH26hpj3qMJjw7ChzpNebe8s/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4x/MS5iaWdjb21tZXJj/ZS5jb20vcy1ra2pv/eDE0NzR4L2ltYWdl/cy9zdGVuY2lsLzUw/MHg2NTkvcHJvZHVj/dHMvNTQ1NS8xMDU3/Mi9FTEctU1RSRUFN/REVDS01LMl9WSUVX/XzJfXzAxODQyLjE3/NjI4Njk0MjYucG5n/P2M9MQ"
+    }
+]
